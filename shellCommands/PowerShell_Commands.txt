@@ -1,0 +1,80 @@
+# Perl and Python scripts are directly executable from Cygwin terminal by adding:
+export PATH="$PATH:/cygdrive/d/STUDY/Program/biotools"
+# to the .bashrc file
+
+### get_genbanks.py ###
+get_genbanks.py Cryptotis_cytb_AccNum.txt Cryptotis_cytb.gb
+get_genbanks.py Cryptotis_cytb_AccNum_test.txt Cryptotis_cytb_test.gb
+get_genbanks.py MZ457410 Cryptotis_cytb_test.gb
+
+### extract_genes.pl ###
+extract_genes.pl -h
+extract_genes.pl -showgenes
+
+### CYTB ###
+extract_genes.pl -g CYTB_ALL_BatchEntrez.gb -out CYTB_ALL -regiontypes CDS -k
+extract_genes.pl -g CYTB_LONGSEQ_BatchEntrez.gb -out CYTB_LONGSEQ -regiontypes CDS -k
+
+### rRNA_12S ###
+extract_genes.pl -g rRNA_12S_ALL_BatchEntrez.gb -out rRNA_12S_ALL -regiontypes rRNA -k
+extract_genes.pl -g rRNA_12S_LONGSEQ_BatchEntrez.gb -out rRNA_12S_LONGSEQ -regiontypes rRNA -k
+
+### rRNA_16S ###
+extract_genes.pl -g rRNA_16S_ALL_BatchEntrez.gb -out rRNA_16S_ALL -regiontypes rRNA -k
+extract_genes.pl -g rRNA_16S_LONGSEQ_BatchEntrez.gb -out rRNA_16S_LONGSEQ -regiontypes rRNA -k
+
+### COX1 ###
+extract_genes.pl -g COX1_ALL_BatchEntrez.gb -out COX1_ALL -regiontypes CDS -k
+extract_genes.pl -g COX1_LONGSEQ_BatchEntrez.gb -out COX1_LONGSEQ -regiontypes CDS -k
+
+### COX2 ###
+extract_genes.pl -g COX2_ALL_BatchEntrez.gb -out COX2_ALL -regiontypes CDS -k
+extract_genes.pl -g COX2_LONGSEQ_BatchEntrez.gb -out COX2_LONGSEQ -regiontypes CDS -k
+
+
+### clustalo ###
+clustalo --help
+
+### rRNA_12S ###
+clustalo --infile=rRNA_12S_ALL_named.fasta --outfile=rRNA_12S_ALL_named_ALGN.fasta --threads=4 -v
+
+### rRNA_16S ###
+clustalo --infile=rRNA_16S_ALL_named.fasta --outfile=rRNA_16S_ALL_named_ALGN.fasta --threads=4 -v
+
+### COX1 ###
+clustalo --infile=COX1_ALL_named.fasta --outfile=COX1_ALL_named_ALGN.fasta --threads=4 -v
+
+### CYTB ###
+clustalo --infile=CYTB_ALL_named.fasta --outfile=CYTB_ALL_named_ALGN.fasta --threads=6 -v
+clustalo --infile=CYTB_LONGSEQ_named.fasta --outfile=CYTB_LONGSEQ_named_ALGN.fasta --threads=6 -v
+
+### APOB ###
+clustalo --infile=APOB_ALL_named.fasta --outfile=APOB_ALL_named_ALGN.fasta --threads=4 -v
+### BRCA1 ###
+clustalo --infile=BRCA1_ALL_named.fasta --outfile=BRCA1_ALL_named_ALGN.fasta --threads=4 -v
+### RAG1 ###
+clustalo --infile=RAG1_ALL_named.fasta --outfile=RAG1_ALL_named_ALGN.fasta --threads=4 -v
+### RAG2 ###
+clustalo --infile=RAG2_ALL_named.fasta --outfile=RAG2_ALL_named_ALGN.fasta --threads=4 -v
+
+
+### PAUP* NJ ###
+
+### CYTB ###
+paup
+execute CYTB_ALL_paup_nj.txt
+execute CYTB_LONGSEQ_paup_nj.txt
+
+### rRNA_12S ###
+paup
+execute rRNA_12S_ALL_paup_nj.txt
+execute rRNA_12S_LONGSEQ_paup_nj.txt
+
+
+### MrBayes ###
+execute mb_Cryptotis_CYTB.nex
+execute mb_RAG1.nex
+execute mb_RAG1_cleaned.nex
+
+
+

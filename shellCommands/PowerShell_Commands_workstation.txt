@@ -1,0 +1,26 @@
+##### Methods/Procudures #####
+For mitochondrial genes and rRNAs
+R scripts to (1) Search GenBank nucleotide database
+			  (2) Output accession number list of (a) ALL sequences as "soricids_[gene]_AccNum.txt" and (b) LONGSEQ longest sequences "soricids_[gene]_LongSeq_AccNum.txt"
+Manually (1) Download GenBank files (.gb) as "soricids_[gene]_ALL_BatchEntrez.gb" and "soricids_[gene]_LONGSEQ_BatchEntrez.gb"
+Perl scripts to (1) Parse .gb files to output desired genes
+Manually (2) Clustal Omega to make MSA
+
+perl ..\..\..\..\biotools\extract_genes.pl -h
+
+
+perl ..\..\..\..\biotools\extract_genes.pl -g soricids_RAG1_ALL_BatchEntrez.gb -out soricids_RAG1_Seqs -regiontypes CDS -k
+perl ..\..\..\..\biotools\extract_genes.pl -g soricids_RAG1_ALL_BatchEntrez.gb -out soricids_RAG1_Seqs -regions RAG1 -regiontypes CDS -k
+
+perl ..\..\..\..\biotools\extract_genes.pl -g soricids_CYTB_LONGSEQ_BatchEntrez.gb -out soricids_CYTB_LONGSEQ -regiontypes CDS -k
+
+perl ..\..\..\..\biotools\extract_genes.pl -g soricids_CYTB_ALL_BatchEntrez.gb -out soricids_CYTB_ALL -regiontypes CDS -k
+
+
+..\..\..\..\..\clustal-omega-1.2.2-win64\clustalo.exe --help
+
+..\..\..\..\..\clustal-omega-1.2.2-win64\clustalo.exe --infile=soricids_CYTB_ALL_named.fasta --outfile=soricids_CYTB_ALL_named_ALGN.fasta --threads=4 -v
+..\..\..\..\..\..\clustal-omega-1.2.2-win64\clustalo.exe --infile=soricids_CYTB_LONGSEQ_named.fasta --outfile=soricids_CYTB_LONGSEQ_named_ALGN.fasta --threads=4 -v
+
+
+..\..\..\..\..\PAUP\paup4c.exe

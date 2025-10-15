@@ -1,0 +1,9 @@
+#NEXUS
+
+BEGIN PAUP;
+
+	execute GHR_ALL_named_ALGN.nex;
+	nj;
+	savetrees brlens=yes file=GHR_ALL_named_ALGN_NJ.tre;
+
+END;

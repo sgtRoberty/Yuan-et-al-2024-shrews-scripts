@@ -1,0 +1,9 @@
+#NEXUS
+
+BEGIN PAUP;
+
+	execute COX2_ALL_named_ALGN.nex;
+	nj;
+	savetrees brlens=yes file=COX2_ALL_named_ALGN_NJ.tre;
+
+END;

@@ -1,0 +1,72 @@
+clustalo --p1=LivingTaxa_Unwrapped_EDITING/rRNA_12S_LONGSEQ_FINAL_named_ALGN_unwrap.fasta --p2=Brace2016Nesophontes/Nesophontes_rRNA_12S.fasta --out=AllTaxa_ALGN/rRNA_12S_LONGSEQ_FINAL_Nesoph_ALGN.fasta --threads=4 -v 
+
+clustalo --p1=LivingTaxa_Unwrapped_EDITING/rRNA_16S_LONGSEQ_FINAL_named_ALGN_unwrap.fasta --p2=Brace2016Nesophontes/Nesophontes_rRNA_16S.fasta --out=AllTaxa_ALGN/rRNA_16S_LONGSEQ_FINAL_Nesoph_ALGN.fasta --threads=4 -v 
+
+clustalo --p1=LivingTaxa_Unwrapped_EDITING/ND1_LONGSEQ_FINAL_named_ALGN_unwrap.fasta --p2=Brace2016Nesophontes/Nesophontes_ND1.fasta --out=AllTaxa_ALGN/ND1_LONGSEQ_FINAL_Nesoph_ALGN.fasta --threads=4 -v 
+
+clustalo --p1=LivingTaxa_Unwrapped_EDITING/ND2_LONGSEQ_FINAL_named_ALGN_unwrap.fasta --p2=Brace2016Nesophontes/Nesophontes_ND2.fasta --out=AllTaxa_ALGN/ND2_LONGSEQ_FINAL_Nesoph_ALGN.fasta --threads=4 -v 
+
+clustalo --p1=LivingTaxa_Unwrapped_EDITING/COX1_LONGSEQ_FINAL_named_ALGN_unwrap.fasta --p2=Brace2016Nesophontes/Nesophontes_COX1.fasta --out=AllTaxa_ALGN/COX1_LONGSEQ_FINAL_Nesoph_ALGN.fasta --threads=4 -v 
+
+clustalo --p1=LivingTaxa_Unwrapped_EDITING/COX2_LONGSEQ_FINAL_named_ALGN_unwrap.fasta --p2=Brace2016Nesophontes/Nesophontes_COX2.fasta --out=AllTaxa_ALGN/COX2_LONGSEQ_FINAL_Nesoph_ALGN.fasta --threads=4 -v 
+
+clustalo --p1=LivingTaxa_Unwrapped_EDITING/ATP8_LONGSEQ_FINAL_named_ALGN_unwrap.fasta --p2=Brace2016Nesophontes/Nesophontes_ATP8.fasta --out=AllTaxa_ALGN/ATP8_LONGSEQ_FINAL_Nesoph_ALGN.fasta --threads=4 -v 
+
+clustalo --p1=LivingTaxa_Unwrapped_EDITING/ATP6_LONGSEQ_FINAL_named_ALGN_unwrap.fasta --p2=Brace2016Nesophontes/Nesophontes_ATP6.fasta --out=AllTaxa_ALGN/ATP6_LONGSEQ_FINAL_Nesoph_ALGN.fasta --threads=4 -v 
+
+clustalo --p1=LivingTaxa_Unwrapped_EDITING/COX3_LONGSEQ_FINAL_named_ALGN_unwrap.fasta --p2=Brace2016Nesophontes/Nesophontes_COX3.fasta --out=AllTaxa_ALGN/COX3_LONGSEQ_FINAL_Nesoph_ALGN.fasta --threads=4 -v 
+
+clustalo --p1=LivingTaxa_Unwrapped_EDITING/ND3_LONGSEQ_FINAL_named_ALGN_unwrap.fasta --p2=Brace2016Nesophontes/Nesophontes_ND3.fasta --out=AllTaxa_ALGN/ND3_LONGSEQ_FINAL_Nesoph_ALGN.fasta --threads=4 -v 
+
+clustalo --p1=LivingTaxa_Unwrapped_EDITING/ND4L_LONGSEQ_FINAL_named_ALGN_unwrap.fasta --p2=Brace2016Nesophontes/Nesophontes_ND4L.fasta --out=AllTaxa_ALGN/ND4L_LONGSEQ_FINAL_Nesoph_ALGN.fasta --threads=4 -v 
+
+clustalo --p1=LivingTaxa_Unwrapped_EDITING/ND4_LONGSEQ_FINAL_named_ALGN_unwrap.fasta --p2=Brace2016Nesophontes/Nesophontes_ND4.fasta --out=AllTaxa_ALGN/ND4_LONGSEQ_FINAL_Nesoph_ALGN.fasta --threads=4 -v 
+
+clustalo --p1=LivingTaxa_Unwrapped_EDITING/ND5_LONGSEQ_FINAL_named_ALGN_unwrap.fasta --p2=Brace2016Nesophontes/Nesophontes_ND5.fasta --out=AllTaxa_ALGN/ND5_LONGSEQ_FINAL_Nesoph_ALGN.fasta --threads=4 -v 
+
+clustalo --p1=LivingTaxa_Unwrapped_EDITING/ND6_LONGSEQ_FINAL_named_ALGN_unwrap.fasta --p2=Brace2016Nesophontes/Nesophontes_ND6.fasta --out=AllTaxa_ALGN/ND6_LONGSEQ_FINAL_Nesoph_ALGN.fasta --threads=4 -v 
+
+clustalo --p1=LivingTaxa_Unwrapped_EDITING/CYTB_LONGSEQ_FINAL_named_ALGN_unwrap.fasta --p2=Brace2016Nesophontes/Nesophontes_CYTB.fasta --out=AllTaxa_ALGN/CYTB_LONGSEQ_FINAL_Nesoph_ALGN.fasta --threads=4 -v 
+
+clustalo --p1=LivingTaxa_Unwrapped_EDITING/ADORA3_LONGSEQ_FINAL_named_ALGN_unwrap.fasta --p2=Brace2016Nesophontes/Nesophontes_ADORA3.fasta --out=AllTaxa_ALGN/ADORA3_LONGSEQ_FINAL_Nesoph_ALGN.fasta --threads=4 -v 
+
+clustalo --p1=LivingTaxa_Unwrapped_EDITING/ADRA2B_LONGSEQ_FINAL_named_ALGN_unwrap.fasta --p2=Brace2016Nesophontes/Nesophontes_ADRA2B.fasta --out=AllTaxa_ALGN/ADRA2B_LONGSEQ_FINAL_Nesoph_ALGN.fasta --threads=4 -v 
+
+clustalo --p1=LivingTaxa_Unwrapped_EDITING/ADRB2_LONGSEQ_FINAL_named_ALGN_unwrap.fasta --p2=Brace2016Nesophontes/Nesophontes_ADRB2.fasta --out=AllTaxa_ALGN/ADRB2_LONGSEQ_FINAL_Nesoph_ALGN.fasta --threads=4 -v 
+
+clustalo --p1=LivingTaxa_Unwrapped_EDITING/APOB_LONGSEQ_FINAL_named_ALGN_unwrap.fasta --p2=Brace2016Nesophontes/Nesophontes_APOB.fasta --out=AllTaxa_ALGN/APOB_LONGSEQ_FINAL_Nesoph_ALGN.fasta --threads=4 -v 
+
+clustalo --p1=LivingTaxa_Unwrapped_EDITING/APP_LONGSEQ_FINAL_named_ALGN_unwrap.fasta --p2=Brace2016Nesophontes/Nesophontes_APP.fasta --out=AllTaxa_ALGN/APP_LONGSEQ_FINAL_Nesoph_ALGN.fasta --threads=4 -v 
+
+clustalo --p1=LivingTaxa_Unwrapped_EDITING/ATP7A_LONGSEQ_FINAL_named_ALGN_unwrap.fasta --p2=Brace2016Nesophontes/Nesophontes_ATP7A.fasta --out=AllTaxa_ALGN/ATP7A_LONGSEQ_FINAL_Nesoph_ALGN.fasta --threads=4 -v 
+
+clustalo --p1=LivingTaxa_Unwrapped_EDITING/BCHE_LONGSEQ_FINAL_named_ALGN_unwrap.fasta --p2=Brace2016Nesophontes/Nesophontes_BCHE.fasta --out=AllTaxa_ALGN/BCHE_LONGSEQ_FINAL_Nesoph_ALGN.fasta --threads=4 -v 
+
+clustalo --p1=LivingTaxa_Unwrapped_EDITING/BDNF_LONGSEQ_FINAL_named_ALGN_unwrap.fasta --p2=Brace2016Nesophontes/Nesophontes_BDNF.fasta --out=AllTaxa_ALGN/BDNF_LONGSEQ_FINAL_Nesoph_ALGN.fasta --threads=4 -v 
+
+clustalo --p1=LivingTaxa_Unwrapped_EDITING/BMI1_LONGSEQ_FINAL_named_ALGN_unwrap.fasta --p2=Brace2016Nesophontes/Nesophontes_BMI1.fasta --out=AllTaxa_ALGN/BMI1_LONGSEQ_FINAL_Nesoph_ALGN.fasta --threads=4 -v 
+
+clustalo --p1=LivingTaxa_Unwrapped_EDITING/BMP4_LONGSEQ_FINAL_named_ALGN_unwrap.fasta --p2=Brace2016Nesophontes/Nesophontes_BMP4.fasta --out=AllTaxa_ALGN/BMP4_LONGSEQ_FINAL_Nesoph_ALGN.fasta --threads=4 -v 
+
+clustalo --p1=LivingTaxa_Unwrapped_EDITING/BRCA1_LONGSEQ_FINAL_named_ALGN_unwrap.fasta --p2=Brace2016Nesophontes/Nesophontes_BRCA1.fasta --out=AllTaxa_ALGN/BRCA1_LONGSEQ_FINAL_Nesoph_ALGN.fasta --threads=4 -v 
+
+clustalo --p1=LivingTaxa_Unwrapped_EDITING/CREM_LONGSEQ_FINAL_named_ALGN_unwrap.fasta --p2=Brace2016Nesophontes/Nesophontes_CREM.fasta --out=AllTaxa_ALGN/CREM_LONGSEQ_FINAL_Nesoph_ALGN.fasta --threads=4 -v 
+
+clustalo --p1=LivingTaxa_Unwrapped_EDITING/EDG1_LONGSEQ_FINAL_named_ALGN_unwrap.fasta --p2=Brace2016Nesophontes/Nesophontes_EDG1.fasta --out=AllTaxa_ALGN/EDG1_LONGSEQ_FINAL_Nesoph_ALGN.fasta --threads=4 -v 
+
+clustalo --p1=LivingTaxa_Unwrapped_EDITING/GHR_LONGSEQ_FINAL_named_ALGN_unwrap.fasta --p2=Brace2016Nesophontes/Nesophontes_GHR.fasta --out=AllTaxa_ALGN/GHR_LONGSEQ_FINAL_Nesoph_ALGN.fasta --threads=4 -v 
+
+clustalo --p1=LivingTaxa_Unwrapped_EDITING/PLCB4_LONGSEQ_FINAL_named_ALGN_unwrap.fasta --p2=Brace2016Nesophontes/Nesophontes_PLCB4.fasta --out=AllTaxa_ALGN/PLCB4_LONGSEQ_FINAL_Nesoph_ALGN.fasta --threads=4 -v 
+
+clustalo --p1=LivingTaxa_Unwrapped_EDITING/RAG1_LONGSEQ_FINAL_named_ALGN_unwrap.fasta --p2=Brace2016Nesophontes/Nesophontes_RAG1.fasta --out=AllTaxa_ALGN/RAG1_LONGSEQ_FINAL_Nesoph_ALGN.fasta --threads=4 -v 
+
+clustalo --p1=LivingTaxa_Unwrapped_EDITING/RAG2_LONGSEQ_FINAL_named_ALGN_unwrap.fasta --p2=Brace2016Nesophontes/Nesophontes_RAG2.fasta --out=AllTaxa_ALGN/RAG2_LONGSEQ_FINAL_Nesoph_ALGN.fasta --threads=4 -v 
+
+clustalo --p1=LivingTaxa_Unwrapped_EDITING/RHO_LONGSEQ_FINAL_named_ALGN_unwrap.fasta --p2=Brace2016Nesophontes/Nesophontes_RHO.fasta --out=AllTaxa_ALGN/RHO_LONGSEQ_FINAL_Nesoph_ALGN.fasta --threads=4 -v 
+
+clustalo --p1=LivingTaxa_Unwrapped_EDITING/TTN_LONGSEQ_FINAL_named_ALGN_unwrap.fasta --p2=Brace2016Nesophontes/Nesophontes_TTN.fasta --out=AllTaxa_ALGN/TTN_LONGSEQ_FINAL_Nesoph_ALGN.fasta --threads=4 -v 
+
+clustalo --p1=LivingTaxa_Unwrapped_EDITING/TYR_LONGSEQ_FINAL_named_ALGN_unwrap.fasta --p2=Brace2016Nesophontes/Nesophontes_TYR.fasta --out=AllTaxa_ALGN/TYR_LONGSEQ_FINAL_Nesoph_ALGN.fasta --threads=4 -v 
+
+clustalo --p1=LivingTaxa_Unwrapped_EDITING/VWF_LONGSEQ_FINAL_named_ALGN_unwrap.fasta --p2=Brace2016Nesophontes/Nesophontes_VWF.fasta --out=AllTaxa_ALGN/VWF_LONGSEQ_FINAL_Nesoph_ALGN.fasta --threads=4 -v 
+

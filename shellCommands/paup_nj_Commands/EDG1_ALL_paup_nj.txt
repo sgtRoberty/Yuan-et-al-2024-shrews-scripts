@@ -1,0 +1,9 @@
+#NEXUS
+
+BEGIN PAUP;
+
+	execute EDG1_ALL_named_ALGN.nex;
+	nj;
+	savetrees brlens=yes file=EDG1_ALL_named_ALGN_NJ.tre;
+
+END;

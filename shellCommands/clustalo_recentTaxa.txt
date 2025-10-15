@@ -1,0 +1,72 @@
+clustalo --in=recentTaxa_rRNA_12S.fasta --out=recentTaxa_rRNA_12S_ALGN.fasta --threads=8 -v 
+
+clustalo --in=recentTaxa_rRNA_16S.fasta --out=recentTaxa_rRNA_16S_ALGN.fasta --threads=8 -v 
+
+clustalo --in=recentTaxa_ND1.fasta --out=recentTaxa_ND1_ALGN.fasta --threads=8 -v 
+
+clustalo --in=recentTaxa_ND2.fasta --out=recentTaxa_ND2_ALGN.fasta --threads=8 -v 
+
+clustalo --in=recentTaxa_COX1.fasta --out=recentTaxa_COX1_ALGN.fasta --threads=8 -v 
+
+clustalo --in=recentTaxa_COX2.fasta --out=recentTaxa_COX2_ALGN.fasta --threads=8 -v 
+
+clustalo --in=recentTaxa_ATP8.fasta --out=recentTaxa_ATP8_ALGN.fasta --threads=8 -v 
+
+clustalo --in=recentTaxa_ATP6.fasta --out=recentTaxa_ATP6_ALGN.fasta --threads=8 -v 
+
+clustalo --in=recentTaxa_COX3.fasta --out=recentTaxa_COX3_ALGN.fasta --threads=8 -v 
+
+clustalo --in=recentTaxa_ND3.fasta --out=recentTaxa_ND3_ALGN.fasta --threads=8 -v 
+
+clustalo --in=recentTaxa_ND4L.fasta --out=recentTaxa_ND4L_ALGN.fasta --threads=8 -v 
+
+clustalo --in=recentTaxa_ND4.fasta --out=recentTaxa_ND4_ALGN.fasta --threads=8 -v 
+
+clustalo --in=recentTaxa_ND5.fasta --out=recentTaxa_ND5_ALGN.fasta --threads=8 -v 
+
+clustalo --in=recentTaxa_ND6.fasta --out=recentTaxa_ND6_ALGN.fasta --threads=8 -v 
+
+clustalo --in=recentTaxa_CYTB.fasta --out=recentTaxa_CYTB_ALGN.fasta --threads=8 -v 
+
+clustalo --in=recentTaxa_ADORA3.fasta --out=recentTaxa_ADORA3_ALGN.fasta --threads=8 -v 
+
+clustalo --in=recentTaxa_ADRA2B.fasta --out=recentTaxa_ADRA2B_ALGN.fasta --threads=8 -v 
+
+clustalo --in=recentTaxa_ADRB2.fasta --out=recentTaxa_ADRB2_ALGN.fasta --threads=8 -v 
+
+clustalo --in=recentTaxa_APOB.fasta --out=recentTaxa_APOB_ALGN.fasta --threads=8 -v 
+
+clustalo --in=recentTaxa_APP.fasta --out=recentTaxa_APP_ALGN.fasta --threads=8 -v 
+
+clustalo --in=recentTaxa_ATP7A.fasta --out=recentTaxa_ATP7A_ALGN.fasta --threads=8 -v 
+
+clustalo --in=recentTaxa_BCHE.fasta --out=recentTaxa_BCHE_ALGN.fasta --threads=8 -v 
+
+clustalo --in=recentTaxa_BDNF.fasta --out=recentTaxa_BDNF_ALGN.fasta --threads=8 -v 
+
+clustalo --in=recentTaxa_BMI1.fasta --out=recentTaxa_BMI1_ALGN.fasta --threads=8 -v 
+
+clustalo --in=recentTaxa_BMP4.fasta --out=recentTaxa_BMP4_ALGN.fasta --threads=8 -v 
+
+clustalo --in=recentTaxa_BRCA1.fasta --out=recentTaxa_BRCA1_ALGN.fasta --threads=8 -v 
+
+clustalo --in=recentTaxa_CREM.fasta --out=recentTaxa_CREM_ALGN.fasta --threads=8 -v 
+
+clustalo --in=recentTaxa_EDG1.fasta --out=recentTaxa_EDG1_ALGN.fasta --threads=8 -v 
+
+clustalo --in=recentTaxa_GHR.fasta --out=recentTaxa_GHR_ALGN.fasta --threads=8 -v 
+
+clustalo --in=recentTaxa_PLCB4.fasta --out=recentTaxa_PLCB4_ALGN.fasta --threads=8 -v 
+
+clustalo --in=recentTaxa_RAG1.fasta --out=recentTaxa_RAG1_ALGN.fasta --threads=8 -v 
+
+clustalo --in=recentTaxa_RAG2.fasta --out=recentTaxa_RAG2_ALGN.fasta --threads=8 -v 
+
+clustalo --in=recentTaxa_RHO.fasta --out=recentTaxa_RHO_ALGN.fasta --threads=8 -v 
+
+clustalo --in=recentTaxa_TTN.fasta --out=recentTaxa_TTN_ALGN.fasta --threads=8 -v 
+
+clustalo --in=recentTaxa_TYR.fasta --out=recentTaxa_TYR_ALGN.fasta --threads=8 -v 
+
+clustalo --in=recentTaxa_VWF.fasta --out=recentTaxa_VWF_ALGN.fasta --threads=8 -v 
+

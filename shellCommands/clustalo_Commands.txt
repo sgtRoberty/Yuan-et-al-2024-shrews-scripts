@@ -1,0 +1,108 @@
+clustalo --infile=rRNA_12S_ALL_named.fasta --outfile=rRNA_12S_ALL_named_ALGN.fasta --threads=4 -v 
+clustalo --infile=rRNA_12S_LONGSEQ_FINAL_named.fasta --outfile=rRNA_12S_LONGSEQ_FINAL_named_ALGN.fasta --threads=4 -v 
+
+clustalo --infile=rRNA_16S_ALL_named.fasta --outfile=rRNA_16S_ALL_named_ALGN.fasta --threads=4 -v 
+clustalo --infile=rRNA_16S_LONGSEQ_FINAL_named.fasta --outfile=rRNA_16S_LONGSEQ_FINAL_named_ALGN.fasta --threads=4 -v 
+
+clustalo --infile=ND1_ALL_named.fasta --outfile=ND1_ALL_named_ALGN.fasta --threads=4 -v 
+clustalo --infile=ND1_LONGSEQ_FINAL_named.fasta --outfile=ND1_LONGSEQ_FINAL_named_ALGN.fasta --threads=4 -v 
+
+clustalo --infile=ND2_ALL_named.fasta --outfile=ND2_ALL_named_ALGN.fasta --threads=4 -v 
+clustalo --infile=ND2_LONGSEQ_FINAL_named.fasta --outfile=ND2_LONGSEQ_FINAL_named_ALGN.fasta --threads=4 -v 
+
+clustalo --infile=COX1_ALL_named.fasta --outfile=COX1_ALL_named_ALGN.fasta --threads=4 -v 
+clustalo --infile=COX1_LONGSEQ_FINAL_named.fasta --outfile=COX1_LONGSEQ_FINAL_named_ALGN.fasta --threads=4 -v 
+
+clustalo --infile=COX2_ALL_named.fasta --outfile=COX2_ALL_named_ALGN.fasta --threads=4 -v 
+clustalo --infile=COX2_LONGSEQ_FINAL_named.fasta --outfile=COX2_LONGSEQ_FINAL_named_ALGN.fasta --threads=4 -v 
+
+clustalo --infile=ATP8_ALL_named.fasta --outfile=ATP8_ALL_named_ALGN.fasta --threads=4 -v 
+clustalo --infile=ATP8_LONGSEQ_FINAL_named.fasta --outfile=ATP8_LONGSEQ_FINAL_named_ALGN.fasta --threads=4 -v 
+
+clustalo --infile=ATP6_ALL_named.fasta --outfile=ATP6_ALL_named_ALGN.fasta --threads=4 -v 
+clustalo --infile=ATP6_LONGSEQ_FINAL_named.fasta --outfile=ATP6_LONGSEQ_FINAL_named_ALGN.fasta --threads=4 -v 
+
+clustalo --infile=COX3_ALL_named.fasta --outfile=COX3_ALL_named_ALGN.fasta --threads=4 -v 
+clustalo --infile=COX3_LONGSEQ_FINAL_named.fasta --outfile=COX3_LONGSEQ_FINAL_named_ALGN.fasta --threads=4 -v 
+
+clustalo --infile=ND3_ALL_named.fasta --outfile=ND3_ALL_named_ALGN.fasta --threads=4 -v 
+clustalo --infile=ND3_LONGSEQ_FINAL_named.fasta --outfile=ND3_LONGSEQ_FINAL_named_ALGN.fasta --threads=4 -v 
+
+clustalo --infile=ND4L_ALL_named.fasta --outfile=ND4L_ALL_named_ALGN.fasta --threads=4 -v 
+clustalo --infile=ND4L_LONGSEQ_FINAL_named.fasta --outfile=ND4L_LONGSEQ_FINAL_named_ALGN.fasta --threads=4 -v 
+
+clustalo --infile=ND4_ALL_named.fasta --outfile=ND4_ALL_named_ALGN.fasta --threads=4 -v 
+clustalo --infile=ND4_LONGSEQ_FINAL_named.fasta --outfile=ND4_LONGSEQ_FINAL_named_ALGN.fasta --threads=4 -v 
+
+clustalo --infile=ND5_ALL_named.fasta --outfile=ND5_ALL_named_ALGN.fasta --threads=4 -v 
+clustalo --infile=ND5_LONGSEQ_FINAL_named.fasta --outfile=ND5_LONGSEQ_FINAL_named_ALGN.fasta --threads=4 -v 
+
+clustalo --infile=ND6_ALL_named.fasta --outfile=ND6_ALL_named_ALGN.fasta --threads=4 -v 
+clustalo --infile=ND6_LONGSEQ_FINAL_named.fasta --outfile=ND6_LONGSEQ_FINAL_named_ALGN.fasta --threads=4 -v 
+
+clustalo --infile=CYTB_ALL_named.fasta --outfile=CYTB_ALL_named_ALGN.fasta --threads=4 -v 
+clustalo --infile=CYTB_LONGSEQ_FINAL_named.fasta --outfile=CYTB_LONGSEQ_FINAL_named_ALGN.fasta --threads=4 -v 
+
+clustalo --infile=ADORA3_ALL_named.fasta --outfile=ADORA3_ALL_named_ALGN.fasta --threads=4 -v 
+clustalo --infile=ADORA3_LONGSEQ_FINAL_named.fasta --outfile=ADORA3_LONGSEQ_FINAL_named_ALGN.fasta --threads=4 -v 
+
+clustalo --infile=ADRA2B_ALL_named.fasta --outfile=ADRA2B_ALL_named_ALGN.fasta --threads=4 -v 
+clustalo --infile=ADRA2B_LONGSEQ_FINAL_named.fasta --outfile=ADRA2B_LONGSEQ_FINAL_named_ALGN.fasta --threads=4 -v 
+
+clustalo --infile=ADRB2_ALL_named.fasta --outfile=ADRB2_ALL_named_ALGN.fasta --threads=4 -v 
+clustalo --infile=ADRB2_LONGSEQ_FINAL_named.fasta --outfile=ADRB2_LONGSEQ_FINAL_named_ALGN.fasta --threads=4 -v 
+
+clustalo --infile=APOB_ALL_named.fasta --outfile=APOB_ALL_named_ALGN.fasta --threads=4 -v 
+clustalo --infile=APOB_LONGSEQ_FINAL_named.fasta --outfile=APOB_LONGSEQ_FINAL_named_ALGN.fasta --threads=4 -v 
+
+clustalo --infile=APP_ALL_named.fasta --outfile=APP_ALL_named_ALGN.fasta --threads=4 -v 
+clustalo --infile=APP_LONGSEQ_FINAL_named.fasta --outfile=APP_LONGSEQ_FINAL_named_ALGN.fasta --threads=4 -v 
+
+clustalo --infile=ATP7A_ALL_named.fasta --outfile=ATP7A_ALL_named_ALGN.fasta --threads=4 -v 
+clustalo --infile=ATP7A_LONGSEQ_FINAL_named.fasta --outfile=ATP7A_LONGSEQ_FINAL_named_ALGN.fasta --threads=4 -v 
+
+clustalo --infile=BCHE_ALL_named.fasta --outfile=BCHE_ALL_named_ALGN.fasta --threads=4 -v 
+clustalo --infile=BCHE_LONGSEQ_FINAL_named.fasta --outfile=BCHE_LONGSEQ_FINAL_named_ALGN.fasta --threads=4 -v 
+
+clustalo --infile=BDNF_ALL_named.fasta --outfile=BDNF_ALL_named_ALGN.fasta --threads=4 -v 
+clustalo --infile=BDNF_LONGSEQ_FINAL_named.fasta --outfile=BDNF_LONGSEQ_FINAL_named_ALGN.fasta --threads=4 -v 
+
+clustalo --infile=BMI1_ALL_named.fasta --outfile=BMI1_ALL_named_ALGN.fasta --threads=4 -v 
+clustalo --infile=BMI1_LONGSEQ_FINAL_named.fasta --outfile=BMI1_LONGSEQ_FINAL_named_ALGN.fasta --threads=4 -v 
+
+clustalo --infile=BMP4_ALL_named.fasta --outfile=BMP4_ALL_named_ALGN.fasta --threads=4 -v 
+clustalo --infile=BMP4_LONGSEQ_FINAL_named.fasta --outfile=BMP4_LONGSEQ_FINAL_named_ALGN.fasta --threads=4 -v 
+
+clustalo --infile=BRCA1_ALL_named.fasta --outfile=BRCA1_ALL_named_ALGN.fasta --threads=4 -v 
+clustalo --infile=BRCA1_LONGSEQ_FINAL_named.fasta --outfile=BRCA1_LONGSEQ_FINAL_named_ALGN.fasta --threads=4 -v 
+
+clustalo --infile=CREM_ALL_named.fasta --outfile=CREM_ALL_named_ALGN.fasta --threads=4 -v 
+clustalo --infile=CREM_LONGSEQ_FINAL_named.fasta --outfile=CREM_LONGSEQ_FINAL_named_ALGN.fasta --threads=4 -v 
+
+clustalo --infile=EDG1_ALL_named.fasta --outfile=EDG1_ALL_named_ALGN.fasta --threads=4 -v 
+clustalo --infile=EDG1_LONGSEQ_FINAL_named.fasta --outfile=EDG1_LONGSEQ_FINAL_named_ALGN.fasta --threads=4 -v 
+
+clustalo --infile=GHR_ALL_named.fasta --outfile=GHR_ALL_named_ALGN.fasta --threads=4 -v 
+clustalo --infile=GHR_LONGSEQ_FINAL_named.fasta --outfile=GHR_LONGSEQ_FINAL_named_ALGN.fasta --threads=4 -v 
+
+clustalo --infile=PLCB4_ALL_named.fasta --outfile=PLCB4_ALL_named_ALGN.fasta --threads=4 -v 
+clustalo --infile=PLCB4_LONGSEQ_FINAL_named.fasta --outfile=PLCB4_LONGSEQ_FINAL_named_ALGN.fasta --threads=4 -v 
+
+clustalo --infile=RAG1_ALL_named.fasta --outfile=RAG1_ALL_named_ALGN.fasta --threads=4 -v 
+clustalo --infile=RAG1_LONGSEQ_FINAL_named.fasta --outfile=RAG1_LONGSEQ_FINAL_named_ALGN.fasta --threads=4 -v 
+
+clustalo --infile=RAG2_ALL_named.fasta --outfile=RAG2_ALL_named_ALGN.fasta --threads=4 -v 
+clustalo --infile=RAG2_LONGSEQ_FINAL_named.fasta --outfile=RAG2_LONGSEQ_FINAL_named_ALGN.fasta --threads=4 -v 
+
+clustalo --infile=RHO_ALL_named.fasta --outfile=RHO_ALL_named_ALGN.fasta --threads=4 -v 
+clustalo --infile=RHO_LONGSEQ_FINAL_named.fasta --outfile=RHO_LONGSEQ_FINAL_named_ALGN.fasta --threads=4 -v 
+
+clustalo --infile=TTN_ALL_named.fasta --outfile=TTN_ALL_named_ALGN.fasta --threads=4 -v 
+clustalo --infile=TTN_LONGSEQ_FINAL_named.fasta --outfile=TTN_LONGSEQ_FINAL_named_ALGN.fasta --threads=4 -v 
+
+clustalo --infile=TYR_ALL_named.fasta --outfile=TYR_ALL_named_ALGN.fasta --threads=4 -v 
+clustalo --infile=TYR_LONGSEQ_FINAL_named.fasta --outfile=TYR_LONGSEQ_FINAL_named_ALGN.fasta --threads=4 -v 
+
+clustalo --infile=VWF_ALL_named.fasta --outfile=VWF_ALL_named_ALGN.fasta --threads=4 -v 
+clustalo --infile=VWF_LONGSEQ_FINAL_named.fasta --outfile=VWF_LONGSEQ_FINAL_named_ALGN.fasta --threads=4 -v 
+

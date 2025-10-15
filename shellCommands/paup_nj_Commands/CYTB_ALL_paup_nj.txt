@@ -1,0 +1,9 @@
+#NEXUS
+
+BEGIN PAUP;
+
+	execute CYTB_ALL_named_ALGN.nex;
+	nj;
+	savetrees brlens=yes file=CYTB_ALL_named_ALGN_NJ.tre;
+
+END;

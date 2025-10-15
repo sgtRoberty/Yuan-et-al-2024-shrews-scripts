@@ -1,0 +1,60 @@
+extract_genes.pl -g rRNA_12S_ALL_BatchEntrez.gb -out rRNA_12S_ALL -regiontypes rRNA -k 
+extract_genes.pl -g rRNA_12S_LONGSEQ_BatchEntrez.gb -out rRNA_12S_LONGSEQ -regiontypes rRNA -k
+extract_genes.pl -g rRNA_12S_LONGSEQ_FINAL_BatchEntrez.gb -out rRNA_12S_LONGSEQ_FINAL -regiontypes rRNA -k 
+
+extract_genes.pl -g rRNA_16S_ALL_BatchEntrez.gb -out rRNA_16S_ALL -regiontypes rRNA -k 
+extract_genes.pl -g rRNA_16S_LONGSEQ_BatchEntrez.gb -out rRNA_16S_LONGSEQ -regiontypes rRNA -k
+extract_genes.pl -g rRNA_16S_LONGSEQ_FINAL_BatchEntrez.gb -out rRNA_16S_LONGSEQ_FINAL -regiontypes rRNA -k 
+
+extract_genes.pl -g ND1_ALL_BatchEntrez.gb -out ND1_ALL -regiontypes CDS -k 
+extract_genes.pl -g ND1_LONGSEQ_BatchEntrez.gb -out ND1_LONGSEQ -regiontypes CDS -k 
+extract_genes.pl -g ND1_LONGSEQ_FINAL_BatchEntrez.gb -out ND1_LONGSEQ_FINAL -regiontypes CDS -k 
+
+extract_genes.pl -g ND2_ALL_BatchEntrez.gb -out ND2_ALL -regiontypes CDS -k 
+extract_genes.pl -g ND2_LONGSEQ_BatchEntrez.gb -out ND2_LONGSEQ -regiontypes CDS -k 
+extract_genes.pl -g ND2_LONGSEQ_FINAL_BatchEntrez.gb -out ND2_LONGSEQ_FINAL -regiontypes CDS -k 
+
+extract_genes.pl -g COX1_ALL_BatchEntrez.gb -out COX1_ALL -regiontypes CDS -k 
+extract_genes.pl -g COX1_LONGSEQ_BatchEntrez.gb -out COX1_LONGSEQ -regiontypes CDS -k 
+extract_genes.pl -g COX1_LONGSEQ_FINAL_BatchEntrez.gb -out COX1_LONGSEQ_FINAL -regiontypes CDS -k 
+
+extract_genes.pl -g COX2_ALL_BatchEntrez.gb -out COX2_ALL -regiontypes CDS -k 
+extract_genes.pl -g COX2_LONGSEQ_BatchEntrez.gb -out COX2_LONGSEQ -regiontypes CDS -k 
+extract_genes.pl -g COX2_LONGSEQ_FINAL_BatchEntrez.gb -out COX2_LONGSEQ_FINAL -regiontypes CDS -k 
+
+extract_genes.pl -g ATP8_ALL_BatchEntrez.gb -out ATP8_ALL -regiontypes CDS -k 
+extract_genes.pl -g ATP8_LONGSEQ_BatchEntrez.gb -out ATP8_LONGSEQ -regiontypes CDS -k 
+extract_genes.pl -g ATP8_LONGSEQ_FINAL_BatchEntrez.gb -out ATP8_LONGSEQ_FINAL -regiontypes CDS -k 
+
+extract_genes.pl -g ATP6_ALL_BatchEntrez.gb -out ATP6_ALL -regiontypes CDS -k 
+extract_genes.pl -g ATP6_LONGSEQ_BatchEntrez.gb -out ATP6_LONGSEQ -regiontypes CDS -k 
+extract_genes.pl -g ATP6_LONGSEQ_FINAL_BatchEntrez.gb -out ATP6_LONGSEQ_FINAL -regiontypes CDS -k 
+
+extract_genes.pl -g COX3_ALL_BatchEntrez.gb -out COX3_ALL -regiontypes CDS -k 
+extract_genes.pl -g COX3_LONGSEQ_BatchEntrez.gb -out COX3_LONGSEQ -regiontypes CDS -k 
+extract_genes.pl -g COX3_LONGSEQ_FINAL_BatchEntrez.gb -out COX3_LONGSEQ_FINAL -regiontypes CDS -k 
+
+extract_genes.pl -g ND3_ALL_BatchEntrez.gb -out ND3_ALL -regiontypes CDS -k 
+extract_genes.pl -g ND3_LONGSEQ_BatchEntrez.gb -out ND3_LONGSEQ -regiontypes CDS -k 
+extract_genes.pl -g ND3_LONGSEQ_FINAL_BatchEntrez.gb -out ND3_LONGSEQ_FINAL -regiontypes CDS -k 
+
+extract_genes.pl -g ND4L_ALL_BatchEntrez.gb -out ND4L_ALL -regiontypes CDS -k 
+extract_genes.pl -g ND4L_LONGSEQ_BatchEntrez.gb -out ND4L_LONGSEQ -regiontypes CDS -k 
+extract_genes.pl -g ND4L_LONGSEQ_FINAL_BatchEntrez.gb -out ND4L_LONGSEQ_FINAL -regiontypes CDS -k 
+
+extract_genes.pl -g ND4_ALL_BatchEntrez.gb -out ND4_ALL -regiontypes CDS -k 
+extract_genes.pl -g ND4_LONGSEQ_BatchEntrez.gb -out ND4_LONGSEQ -regiontypes CDS -k 
+extract_genes.pl -g ND4_LONGSEQ_FINAL_BatchEntrez.gb -out ND4_LONGSEQ_FINAL -regiontypes CDS -k 
+
+extract_genes.pl -g ND5_ALL_BatchEntrez.gb -out ND5_ALL -regiontypes CDS -k 
+extract_genes.pl -g ND5_LONGSEQ_BatchEntrez.gb -out ND5_LONGSEQ -regiontypes CDS -k 
+extract_genes.pl -g ND5_LONGSEQ_FINAL_BatchEntrez.gb -out ND5_LONGSEQ_FINAL -regiontypes CDS -k 
+
+extract_genes.pl -g ND6_ALL_BatchEntrez.gb -out ND6_ALL -regiontypes CDS -k 
+extract_genes.pl -g ND6_LONGSEQ_BatchEntrez.gb -out ND6_LONGSEQ -regiontypes CDS -k 
+extract_genes.pl -g ND6_LONGSEQ_FINAL_BatchEntrez.gb -out ND6_LONGSEQ_FINAL -regiontypes CDS -k 
+
+extract_genes.pl -g CYTB_ALL_BatchEntrez.gb -out CYTB_ALL -regiontypes CDS -k 
+extract_genes.pl -g CYTB_LONGSEQ_BatchEntrez.gb -out CYTB_LONGSEQ -regiontypes CDS -k 
+extract_genes.pl -g CYTB_LONGSEQ_FINAL_BatchEntrez.gb -out CYTB_LONGSEQ_FINAL -regiontypes CDS -k 
+

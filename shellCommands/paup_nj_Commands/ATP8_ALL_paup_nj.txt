@@ -1,0 +1,9 @@
+#NEXUS
+
+BEGIN PAUP;
+
+	execute ATP8_ALL_named_ALGN.nex;
+	nj;
+	savetrees brlens=yes file=ATP8_ALL_named_ALGN_NJ.tre;
+
+END;
